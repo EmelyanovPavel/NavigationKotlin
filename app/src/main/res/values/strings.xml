@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NavigationKotlin</string>
+    <string name="hello_blank_fragment2">Hello_blank_fragment2</string>
+    <string name="button_to_second_fragment">Switching to second screen</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+
+</resources>

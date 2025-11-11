@@ -6,7 +6,6 @@ import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 
 class ArtHelper (context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION) {
-
     override fun onCreate(db: SQLiteDatabase) {
         val createTableQuery = """
             CREATE TABLE $TABLE_NAME (
@@ -18,8 +17,8 @@ class ArtHelper (context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, nu
         """.trimIndent()
         db.execSQL(createTableQuery)
 
-        insertArtwork(db, 1, "Ivan Shishkin", "Morning in the pine forest", "A pine forest, through the centuries-old trees of which the first morning rays of the sun are scattered.")
-        insertArtwork(db, 2, "Ivan Ayvazovskij", "The ninth shaft", "The sea after a strong night storm and the shipwrecked people.")
+        insertArtwork(db, 1, "Ivan Ivanovich Shishkin", "Morning in the pine forest", "A pine forest, through the centuries-old trees of which the first morning rays of the sun are scattered.")
+        insertArtwork(db, 2, "Ivan Konstantinovich Aivazovsky", "The ninth shaft", "The sea after a strong night storm and the shipwrecked people.")
     }
 
     private fun insertArtwork(db: SQLiteDatabase, id: Int, artist: String, painting: String, description: String) {
@@ -53,7 +52,6 @@ class ArtHelper (context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, nu
         private const val DATABASE_NAME = "artworks.db"
         private const val DATABASE_VERSION = 1
         private const val TABLE_NAME = "artworks"
-
         private const val COL_ID = "id"
         private const val COL_ARTIST = "artist"
         private const val COL_PAINTING = "painting"

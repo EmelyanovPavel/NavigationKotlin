@@ -26,7 +26,6 @@ class SecondFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         dbHelper = ArtHelper(requireContext())
-
         tvArtist = view.findViewById(R.id.tvArtist)
         tvPainting = view.findViewById(R.id.tvPainting)
         tvDescription = view.findViewById(R.id.tvDescription)
