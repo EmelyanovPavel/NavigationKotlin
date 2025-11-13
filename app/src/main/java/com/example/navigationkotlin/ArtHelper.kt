@@ -19,6 +19,7 @@ class ArtHelper (context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, nu
 
         insertArtwork(db, 1, "Ivan Ivanovich Shishkin", "Morning in the pine forest", "A pine forest, through the centuries-old trees of which the first morning rays of the sun are scattered.")
         insertArtwork(db, 2, "Ivan Konstantinovich Aivazovsky", "The ninth shaft", "The sea after a strong night storm and the shipwrecked people.")
+        insertArtwork(db, 3, "Vladimir Lukich Borovikovsky", "Portrait of Maria Lopukhina", "Daughter of Count I.A. Tolstoy, sister of F.I. Tolstoy, an American")
     }
 
     private fun insertArtwork(db: SQLiteDatabase, id: Int, artist: String, painting: String, description: String) {
